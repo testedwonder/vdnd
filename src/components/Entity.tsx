@@ -1,10 +1,10 @@
 import React, { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
-import { Entity } from '../types/world';
+import { Entity as EntityType } from '../types/world';
 
 interface EntityProps {
-  entity: Entity;
+  entity: EntityType;
 }
 
 export function Entity({ entity }: EntityProps) {
